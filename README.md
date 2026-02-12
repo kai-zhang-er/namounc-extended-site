@@ -1,2 +1,2 @@
 Website of the paper ...
-https://kai-zhang-er.github.io/namo-uncertainty/
+https://kai-zhang-er.github.io/namounc-extended-site/
